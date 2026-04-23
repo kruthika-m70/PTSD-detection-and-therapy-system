@@ -1,0 +1,30 @@
+{
+  "kar@gmail.com": [
+    {
+      "input_text": "Hello. Good morning. Im feeling bad. Im not in mood",
+      "prediction": "PTSD",
+      "probability": "0.752",
+      "model_name": "Super Learner",
+      "features": {
+        "utt_count": 4.0,
+        "utt_len_mean": 3.25,
+        "utt_len_std": 0.82915619758885,
+        "vader_compound_mean": -0.004599999999999993,
+        "tb_polarity_mean": 2.7755575615628914e-17,
+        "prop_pos": 0.25,
+        "prop_neg": 0.25,
+        "prop_neu": 0.5
+      },
+      "overall_sentiment": {
+        "label": "Neutral",
+        "pos": 0.25,
+        "neg": 0.25,
+        "neu": 0.5,
+        "vader_compound_mean": -0.004599999999999993,
+        "tb_polarity_mean": 2.7755575615628914e-17
+      },
+      "id": 1,
+      "timestamp": "2025-12-08 21:23:38"
+    }
+  ]
+}

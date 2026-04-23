@@ -1,0 +1,32 @@
+{
+  "admin": {
+    "password": "240be518fabd2724ddb6f04eeb1da5967448d7e831c08c8fa822809f74c720a9",
+    "role": "admin",
+    "name": "Administrator",
+    "email": "admin@ptsd-system.com",
+    "created_at": "2025-01-01T00:00:00"
+  },
+  "user": {
+    "password": "e606e38b0d8c19b24cf0ee3808183162ea7cd63ff7912dbb22b5e803286b4446",
+    "role": "user",
+    "name": "Demo User",
+    "email": "user@ptsd-system.com",
+    "created_at": "2025-01-01T00:00:00"
+  },
+  "karti": {
+    "password": "8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92",
+    "role": "user"
+  },
+  "kar@gmail.com": {
+    "password": "8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92",
+    "role": "user"
+  },
+  "sanjukthaaaa": {
+    "password": "8c544df5d02670c5f8f305a9bae770d1277786c5f8df02a568ffbf9a3220827f",
+    "role": "user"
+  },
+  "mkruthika7007@gmail.com": {
+    "password": "15e2b0d3c33891ebb0f1ef609ec419420c20e320ce94c65fbc8c3312448eb225",
+    "role": "user"
+  }
+}
